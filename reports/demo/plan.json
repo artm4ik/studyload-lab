@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "blockMinutes": 30,
+  "totals": {
+    "requested": 13,
+    "scheduled": 12,
+    "missing": 1,
+    "free": 1
+  },
+  "schedule": [
+    {
+      "date": "2027-02-01",
+      "capacity": 4,
+      "free": 0,
+      "assignments": [
+        {
+          "id": "essay",
+          "blocks": 4
+        }
+      ]
+    },
+    {
+      "date": "2027-02-02",
+      "capacity": 1,
+      "free": 0,
+      "assignments": [
+        {
+          "id": "lab",
+          "blocks": 1
+        }
+      ]
+    },
+    {
+      "date": "2027-02-03",
+      "capacity": 2,
+      "free": 0,
+      "assignments": [
+        {
+          "id": "lab",
+          "blocks": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-02-04",
+      "capacity": 0,
+      "free": 0,
+      "assignments": []
+    },
+    {
+      "date": "2027-02-05",
+      "capacity": 3,
+      "free": 0,
+      "assignments": [
+        {
+          "id": "review",
+          "blocks": 3
+        }
+      ]
+    },
+    {
+      "date": "2027-02-06",
+      "capacity": 3,
+      "free": 1,
+      "assignments": [
+        {
+          "id": "slides",
+          "blocks": 2
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "essay",
+      "title": "План эссе",
+      "release": "2027-02-01",
+      "due": "2027-02-02",
+      "blocks": 4,
+      "scheduled": 4,
+      "missing": 0
+    },
+    {
+      "id": "lab",
+      "title": "Схема эксперимента",
+      "release": "2027-02-02",
+      "due": "2027-02-03",
+      "blocks": 4,
+      "scheduled": 3,
+      "missing": 1
+    },
+    {
+      "id": "review",
+      "title": "Обзор литературы",
+      "release": "2027-02-01",
+      "due": "2027-02-05",
+      "blocks": 3,
+      "scheduled": 3,
+      "missing": 0
+    },
+    {
+      "id": "slides",
+      "title": "Слайды доклада",
+      "release": "2027-02-05",
+      "due": "2027-02-06",
+      "blocks": 2,
+      "scheduled": 2,
+      "missing": 0
+    }
+  ]
+}
