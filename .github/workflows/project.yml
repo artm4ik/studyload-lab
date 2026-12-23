@@ -6,16 +6,18 @@ jobs:
   produce-plan:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
       - name: Compute the schedule and produce offline HTML and JSON
         run: node cli.mjs examples/week.json out
+      - name: Verify the permanent example matches the generated output
+        run: diff -ru reports/demo out
       - name: Publish computed figures in the run summary
         run: node tools/summary.mjs out/plan.json >> "$GITHUB_STEP_SUMMARY"
       - name: Upload report for inspection
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: studyload-week
           path: out/

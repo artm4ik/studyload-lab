@@ -31,3 +31,9 @@ node --test test/behaviour.test.mjs test/oracle.test.mjs
 - **[Project CI](.github/workflows/project.yml)** при push или ручном запуске рассчитывает демонстрационную неделю, публикует итог в Summary и прикладывает `studyload-week` с файлами `index.html` и `plan.json`. HTML можно открыть локально без сервера.
 
 Ссылки на конкретные проверки: [SUBMISSION.md](SUBMISSION.md). Использование моделей: [AI_MODELS.md](AI_MODELS.md).
+
+## Структура кода
+
+`cli.mjs` отвечает за аргументы, чтение и запись; `src/planner.mjs` строит детерминированную модель в памяти; `src/render.mjs` отображает её без изменения расчётов. `tools/summary.mjs` превращает тот же JSON в таблицу для страницы запуска. [Образец результата](reports/demo/plan.json) хранится в Git рядом с кодом; Project CI строит отчёт заново и сравнивает его с образцом, прежде чем загрузить артефакт.
+
+Структура материалов для преподавателя основана на [шаблоне AI Engineering Lab 2026](https://gitverse.ru/urfu_itis_tasks/project_2026). Реализация и тесты написаны для этой работы.
